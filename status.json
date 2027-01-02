@@ -1,0 +1,40 @@
+{
+ "at": "2027-01-02T17:50:52Z",
+ "backups": [
+  {
+   "name": "Repo A",
+   "last": "2027-01-02T09:38:11Z",
+   "ok": true,
+   "maxHours": 25
+  },
+  {
+   "name": "Vault",
+   "last": "2027-01-02T09:38:11Z",
+   "ok": true,
+   "maxHours": 25
+  },
+  {
+   "name": "Pocket",
+   "last": "2026-12-29T02:07:36Z",
+   "ok": true,
+   "maxHours": 168
+  }
+ ],
+ "hosts": [
+  {
+   "name": "Mycroft",
+   "up": true,
+   "cpu": 1,
+   "disk": 25,
+   "temp": 38
+  },
+  {
+   "name": "Gandalf",
+   "up": true
+  },
+  {
+   "name": "HAOS",
+   "up": true
+  }
+ ]
+}
